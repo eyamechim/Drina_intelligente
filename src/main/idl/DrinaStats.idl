@@ -1,0 +1,14 @@
+// Interface CORBA du service de statistiques de la drina.
+// Stubs/skeletons : idlj -fall -td src/main/java src/main/idl/DrinaStats.idl  (JDK 8)
+module drina {
+  struct StatEspece {
+    string espece;   // libelle de l'espece (ex. "Dorade")
+    long   nombre;   // nombre de captures
+  };
+  typedef sequence<StatEspece> StatEspeceSeq;
+
+  interface StatistiquesService {
+    StatEspeceSeq getStatistiquesCaptures();
+    long          getTotalCaptures();
+  };
+};

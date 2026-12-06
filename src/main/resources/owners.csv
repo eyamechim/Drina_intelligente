@@ -1,0 +1,4 @@
+# Comptes de DEMONSTRATION : email;nom;motDePasse
+# (les mots de passe sont haches avec PBKDF2 des le chargement ; en production on ne stockerait que le hash)
+ali@drina.tn;Ali;ali123
+mounir@drina.tn;Mounir;mounir123

@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Systeme
+.DS_Store
+Thumbs.db
+
+# Donnees creees par le site web (comptes, drinas, historique)
+data/

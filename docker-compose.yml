@@ -1,0 +1,32 @@
+services:
+  drina-server:
+    build: .
+    container_name: drina-server
+    ports:
+      - "9876:9876/udp"   # sondes UDP
+      - "1050:1050"       # CORBA/IIOP
+      - "1099:1099"       # RMI
+      - "61616:61616"     # broker JMS
+      - "9090:9090"       # passerelle TCP (application mobile)
+    restart: unless-stopped
+
+  # Variante AVEC le site web : docker compose --profile web up --build   (http://localhost:8080)
+  # (ne pas lancer en meme temps que drina-server : memes ports)
+  drina-web:
+    build: .
+    container_name: drina-web
+    profiles: ["web"]
+    entrypoint: ["java", "-Djava.rmi.server.hostname=localhost", "-Ddrina.broker.bind=0.0.0.0", "-Ddrina.data=/app/data", "-cp", "classes:lib/*", "com.drina.web.WebMain"]
+    ports:
+      - "9876:9876/udp"
+      - "1050:1050"       # CORBA/IIOP
+      - "1099:1099"
+      - "61616:61616"
+      - "9090:9090"
+      - "8080:8080"
+    volumes:
+      - drina-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  drina-data:
