@@ -15,3 +15,6 @@ Thumbs.db
 
 # Donnees creees par le site web (comptes, drinas, historique)
 data/
+
+.idea/
+data/
