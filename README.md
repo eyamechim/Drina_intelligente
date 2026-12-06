@@ -226,4 +226,5 @@ Trois situations **différentes**, avec chacune sa détection, sa logique et sa 
 Chaîne : sonde → UDP → serveur → `AlerteService` → Server-Sent Events → fenêtre d'alerte (couleur, animation et son propres à chaque type), page « Alertes », bandeaux du tableau de bord. Journal : `data/alertes.jsonl`.
 Sur la page d'une drina : « J'ai récupéré la drina », « J'ai retiré le De3ech » et trois boutons de scénario de démonstration.
 #   P r o j e t t _ D r i n a _ I n t e l l i g e n t e  
+ #   D r i n a _ i n t e l l i g e n t e  
  
