@@ -1,0 +1,62 @@
+{
+  "prochainOwnerId" : 3,
+  "prochainDrinaId" : 6,
+  "proprietaires" : [ {
+    "id" : 1,
+    "nom" : "Ali",
+    "email" : "ali@drina.tn",
+    "sel" : "bGgvIchG6W+/kRnxdBfQNQ==",
+    "hash" : "0wqqeKmrgqPLamAOsvCC4ndp8+DPgTQIf3MbPpnAtqM=",
+    "creeLe" : 1796572595554
+  }, {
+    "id" : 2,
+    "nom" : "Mounir",
+    "email" : "mounir@drina.tn",
+    "sel" : "5aTD1CNdGKvzxAvWXIDHWA==",
+    "hash" : "FVH+BVkBilsv2OU7RWEHScyGukJiQRqposBIB+3C00E=",
+    "creeLe" : 1796572595715
+  } ],
+  "drinas" : [ {
+    "id" : 2,
+    "ownerId" : 1,
+    "nom" : "Drina Est",
+    "latitude" : 34.7325,
+    "longitude" : 11.2105,
+    "description" : "",
+    "couleur" : "#9d0221",
+    "materiau" : "Palmes",
+    "simulee" : true,
+    "creeLe" : 1796572595748,
+    "seuil" : 10,
+    "recuperationLe" : 1796578095131,
+    "alerteLe" : 1796578148673
+  }, {
+    "id" : 3,
+    "ownerId" : 2,
+    "nom" : "Drina Sud",
+    "latitude" : 34.689,
+    "longitude" : 11.1655,
+    "description" : "",
+    "couleur" : "#9d0221",
+    "materiau" : "Palmes",
+    "simulee" : true,
+    "creeLe" : 1796572595748,
+    "seuil" : 10,
+    "recuperationLe" : 1796572595748,
+    "alerteLe" : 1796572706902
+  }, {
+    "id" : 5,
+    "ownerId" : 1,
+    "nom" : "Drina Nord",
+    "latitude" : 34.7365,
+    "longitude" : 11.2145,
+    "description" : "",
+    "couleur" : "#e0526a",
+    "materiau" : "Palmes",
+    "simulee" : true,
+    "creeLe" : 1796577911974,
+    "seuil" : 10,
+    "recuperationLe" : 1796578095117,
+    "alerteLe" : 1796578149361
+  } ]
+}
